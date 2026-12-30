@@ -1,13 +1,13 @@
-<!-- Profile README for https://github.com/samadewumi. Keep the banner, project cards, and tech SVGs beside this README. -->
+<!-- Profile README for https://github.com/samadewumi. Keep the supplied artwork beside this README. -->
 
 ![Samuel Adewumi — Cyber Sam. Cybersecurity, AI, and robotics.](cybersam-banner.png)
 
 <p align="center">
-  <a href="#curiosity-put-into-practice">About</a> &nbsp; · &nbsp;
-  <a href="#tech-stack">Tech stack</a> &nbsp; · &nbsp;
-  <a href="#selected-work">Projects</a> &nbsp; · &nbsp;
-  <a href="#teaching">Teaching</a> &nbsp; · &nbsp;
-  <a href="#earlier-work">Earlier work</a>
+  <a href="#curiosity-put-into-practice"><img src="nav-about.svg" width="110" height="44" alt="About — go to introduction" /></a>
+  <a href="#tech-stack"><img src="nav-tech-stack.svg" width="140" height="44" alt="Tech stack — go to technologies" /></a>
+  <a href="#selected-work"><img src="nav-projects.svg" width="124" height="44" alt="Projects — go to selected work" /></a>
+  <a href="#teaching"><img src="nav-teaching.svg" width="126" height="44" alt="Teaching — go to courses" /></a>
+  <a href="#earlier-work"><img src="nav-earlier-work.svg" width="150" height="44" alt="Earlier work — go to previous-account information" /></a>
 </p>
 
 ## Curiosity, put into practice.
@@ -16,29 +16,28 @@ I’m **Samuel Adewumi** - I’m interested in **cybersecurity, software develop
 
 ## Tech stack
 
-**Programming & data**
+<p align="center"><strong>Programming &amp; data</strong></p>
+<p align="center">
+  <img src="tech-programming.svg" width="320" alt="C, Java, Python, JavaScript, and SQL" /><br />
+  <sub>C · Java · Python · JavaScript · SQL</sub>
+</p>
 
-<p><img src="tech-programming.svg" width="320" alt="C, Java, Python, JavaScript, and SQL" /></p>
+<p align="center"><strong>Front end</strong></p>
+<p align="center">
+  <img src="tech-frontend.svg" width="254" alt="HTML, CSS, React, and Vue" /><br />
+  <sub>HTML · CSS · React · Vue</sub>
+</p>
 
-C · Java · Python · JavaScript · SQL
-
-**Front end**
-
-<p><img src="tech-frontend.svg" width="254" alt="HTML, CSS, React, and Vue" /></p>
-
-HTML · CSS · React · Vue
-
-**Tools & platforms**
-
-<p><img src="tech-tools.svg" width="320" alt="Android Studio, Visual Studio Code, Git, GitHub, and Linux" /></p>
-
-Android Studio · VS Code · Git · GitHub · Linux
+<p align="center"><strong>Tools &amp; platforms</strong></p>
+<p align="center">
+  <img src="tech-tools.svg" width="320" alt="Android Studio, Visual Studio Code, Git, GitHub, and Linux" /><br />
+  <sub>Android Studio · VS Code · Git · GitHub · Linux</sub>
+</p>
 
 ## Selected work
 
-<p>
+<p align="center">
   <img src="project-temi-card.png" width="400" alt="Temi Receptionist — Android project. Concept artwork of a service robot." />
-  &nbsp;
   <img src="project-rails-card.png" width="400" alt="RAILS — in development. Concept artwork of modular blue and apricot cubes." />
 </p>
 
@@ -56,7 +55,13 @@ Android Studio · VS Code · Git · GitHub · Linux
 
 ## Teaching
 
-**C Programming** &nbsp; / &nbsp; **Java & OOP** &nbsp; / &nbsp; **Operating Systems**
+<p align="center">Programming fundamentals, object-oriented design, and the systems underneath.</p>
+
+<p align="center">
+  <img src="teaching-c.svg" width="260" alt="C Programming — functions, memory, and debugging." />
+  <img src="teaching-java.svg" width="260" alt="Java and OOP — classes, inheritance, and program design." />
+  <img src="teaching-os.svg" width="260" alt="Operating Systems — processes, memory, and Linux." />
+</p>
 
 ---
 
@@ -64,5 +69,4 @@ Android Studio · VS Code · Git · GitHub · Linux
 
 I’m continuing my work here after losing access to my previous GitHub account, [@Samdejii](https://github.com/Samdejii). I’m gradually bringing my earlier projects across, so some repositories on this profile are forks from that account. You can visit my previous profile to explore my earlier work.
 
-<!-- The Temi and RAILS repository URLs are not confirmed yet. Add their links when those repositories are available. -->
-⋮⋮⋮⋮
+<!-- Temi and RAILS links are intentionally on hold at the profile owner's request until those repositories are uploaded. -->
