@@ -12,7 +12,7 @@
 
 ## Curiosity, put into practice.
 
-I’m **Samuel Adewumi**, also known as **Cyber Sam**, with interests in **cybersecurity, software development, AI, and robotics**. I enjoy understanding how systems work and turning ideas into practical projects.
+I’m **Samuel Adewumi**, <!--also known as **Cyber Sam**,--> with interests in **cybersecurity, software development, AI, and robotics**. I enjoy understanding how systems work and turning ideas into practical projects.
 
 I approach my work with **discipline, consistency, and attention to detail**. I value thoughtful design, clear problem-solving, and continuous improvement. I’m **eager to learn, open to feedback, and willing to take on new challenges**.
 
