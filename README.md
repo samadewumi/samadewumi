@@ -1,6 +1,6 @@
 <!-- Profile README for https://github.com/samadewumi. Keep the supplied artwork beside this README. -->
 
-![Samuel Adewumi — Cyber Sam. Cybersecurity, AI, and robotics.](cybersam-banner (2).png)
+![Samuel Adewumi — Cyber Sam. Cybersecurity, AI, and robotics.](cybersam-banner.png)
 
 <!--<p align="center">
   <a href="#curiosity-put-into-practice"><img src="nav-about.svg" width="110" height="44" alt="About — go to introduction" /></a>
