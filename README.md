@@ -2,13 +2,13 @@
 
 ![Samuel Adewumi — Cyber Sam. Cybersecurity, AI, and robotics.](cybersam-banner.png)
 
-<p align="center">
+<!--<p align="center">
   <a href="#curiosity-put-into-practice"><img src="nav-about.svg" width="110" height="44" alt="About — go to introduction" /></a>
   <a href="#tech-stack"><img src="nav-tech-stack.svg" width="140" height="44" alt="Tech stack — go to technologies" /></a>
   <a href="#selected-work"><img src="nav-projects.svg" width="124" height="44" alt="Projects — go to selected work" /></a>
   <a href="#teaching"><img src="nav-teaching.svg" width="126" height="44" alt="Teaching — go to courses" /></a>
   <a href="#earlier-work"><img src="nav-earlier-work.svg" width="150" height="44" alt="Earlier work — go to previous-account information" /></a>
-</p>
+</p>-->
 
 ## Curiosity, put into practice.
 
