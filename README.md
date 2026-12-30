@@ -4,7 +4,7 @@
 
 ## Curiosity, put into practice.
 
-I’m **Samuel Adewumi** - interested in cybersecurity, software development, AI, and robotics. I approach my work with discipline, consistency, and attention to detail. I’m eager to learn, open to feedback, and willing to take on new challenges as I continue developing my skills.
+I’m **Samuel Adewumi** - I’m interested in **cybersecurity, software development, AI, and robotics**. I approach my work with discipline, consistency, and attention to detail. I’m eager to learn, open to feedback, and willing to take on new challenges as I continue developing my skills.
 
 ## Selected work
 
@@ -37,4 +37,11 @@ I’m **Samuel Adewumi** - interested in cybersecurity, software development, AI
 
 **C Programming** &nbsp; / &nbsp; **Java & OOP** &nbsp; / &nbsp; **Operating Systems**
 
+---
+
+### Earlier work
+
+I’m continuing my work here after losing access to my previous GitHub account, [@Samdejii](https://github.com/Samdejii). I’m gradually bringing my earlier projects across, so some repositories on this profile are forks from that account. You can visit my previous profile to explore my earlier work.
+
 <!-- When each project is available on this account, replace its h3 title with an anchor using the verified repository URL. -->
+⋮⋮⋮⋮⋮⋮⋮⋮
